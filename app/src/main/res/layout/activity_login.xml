@@ -102,6 +102,7 @@
                 android:layout_marginStart="110dp"
                 android:layout_marginTop="8dp"
                 android:text="@string/no_account_yet"
+                android:contentDescription="@string/roblox"
                 android:textColor="#5D4037"
                 android:textSize="12sp"
                 app:layout_constraintEnd_toStartOf="@+id/linkSignUp"
@@ -121,6 +122,7 @@
                 app:layout_constraintBottom_toBottomOf="@id/textSignUp"
                 app:layout_constraintStart_toEndOf="@id/textSignUp"
                 app:layout_constraintTop_toTopOf="@id/textSignUp" />
+
 
             <!-- ปุ่ม Login -->
             <Button
